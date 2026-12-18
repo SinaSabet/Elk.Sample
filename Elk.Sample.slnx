@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Order/">
+    <Project Path="OrderService.Api/OrderService.Api.csproj" />
+  </Folder>
+  <Folder Name="/Payment/">
+    <Project Path="PaymentService.Api/PaymentService.Api.csproj" />
+  </Folder>
+</Solution>
